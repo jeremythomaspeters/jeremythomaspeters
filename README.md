@@ -2,7 +2,7 @@
 
 Delivering mail by day. Learning to deliver email by night.
 
-Full-time USPS Letter Carrier since August 2010. Teaching myself to code — Python, HTML, data science, and machine learning — through Boot.dev's Backend Developer Path.
+Full-time USPS Letter Carrier since August 2010.
 
 ## What I'm building
 
