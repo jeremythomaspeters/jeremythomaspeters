@@ -2,7 +2,7 @@
 
 Delivering mail by day. Learning to deliver email by night.
 
-Full-time USPS Letter Carrier since August 2010.
+Full-time USPS Letter Carrier since 2010.
 
 ## What I'm building
 
