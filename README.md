@@ -1,9 +1,5 @@
 # Jeremy Peters
 
-Delivering mail by day. Learning to deliver email by night.
-
-Full-time USPS Letter Carrier since 2010.
-
 ## What I'm building
 
 - **RSS Foundry** — paste a site URL, get a ready-to-publish RSS feed. ([repo](https://github.com/jeremythomaspeters/rss-generator))
