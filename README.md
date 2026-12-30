@@ -1,8 +1,3 @@
-# Jeremy Peters
-
-## What I'm building
-
-
 - **OWASP Top 10 Scanner** — a dependency-free Python static scanner for the OWASP Top 10 (2025). ([repo](https://github.com/jeremythomaspeters/owasp-top10-scanner))
 - **Digest Unsubscriber** — a Gmail add-on that helps you opt out from the senders in your USPS Informed Delivery digests. ([repo](https://github.com/jeremythomaspeters/digest-unsubscriber))
 
